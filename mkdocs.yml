@@ -1,0 +1,18 @@
+site_name: DMS Backend Documentation
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Project Structure: structure.md
+  - Applications:
+      - Accounts App: apps/accounts.md
+      - Inventory App: apps/inventory.md
+      - Operations App: apps/operation.md
+      - Workshop App: apps/workshop.md
+      - Workflow App: apps/workflow.md
+  - Models: models.md
+  - APIs: apis.md
+  - Utilities: utilities.md
+  - Deployment: deployment.md
+  - Code Flow: code-flow.md
